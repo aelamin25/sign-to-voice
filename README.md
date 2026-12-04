@@ -1,8 +1,12 @@
-# SignBridge (sign-to-voice)
+# SignBridge
+
+**Best ElevenLabs Project at Imperial AI Hack 2026.**
 
 A Deaf patient signs to the camera, and an avatar speaks the sentence to the doctor. The doctor's spoken reply
 comes back to the patient in plain words. Built at Imperial AI Hack 2026 with ElevenLabs, Anam and Adaption.
-It is a helper for when an interpreter isn't available, not a replacement for a certified medical interpreter.
+**One moment from the demo:** A patient signs that their head has hurt for three days. The vision model recognises the signs, the language model turns them into a sentence, and the avatar speaks it aloud.
+
+SignBridge is a hackathon prototype. Clinical conversations still require a certified medical interpreter.
 
 © 2026 The SignBridge team. All rights reserved. This repository is public for reading only; it is not
 open source. Please ask before reusing any of it. See [LICENSE](LICENSE).
